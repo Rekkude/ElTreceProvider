@@ -1,0 +1,8 @@
+{
+  "name": "El Trece Repo",
+  "description": "Repositorio de prueba para El Trece (Medcezir)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Rekkude/ElTreceProvider/main/plugins.json"
+  ]
+}

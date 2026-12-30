@@ -8,10 +8,10 @@
     "language": "es",
     "authors": ["Rekkude"],
     "tvTypes": ["TvSeries"],
-    "version": 2,
+    "version": 4,
     "internalName": "ElTreceProvider",
     "description": "Prueba técnica El Trece (Medcezir - Capítulo 4).",
-    "url": "https://raw.githubusercontent.com/Rekkude/ElTreceProvider/main/ElTreceProvider.cs3",
+    "url": "https://raw.githubusercontent.com/Rekkude/ElTreceProvider/main/ElTreceProvider.cs3?v=4",
     "name": "El Trece"
   }
 ]

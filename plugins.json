@@ -1,0 +1,17 @@
+[
+  {
+    "iconUrl": "https://www.eltrecetv.com.ar/favicon.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Rekkude/ElTreceProvider",
+    "fileSize": 0,
+    "status": 1,
+    "language": "es",
+    "authors": ["Rekkude"],
+    "tvTypes": ["TvSeries"],
+    "version": 1,
+    "internalName": "ElTreceProvider",
+    "description": "Prueba técnica El Trece (Medcezir - Capítulo 4).",
+    "url": "https://raw.githubusercontent.com/Rekkude/ElTreceProvider/main/ElTreceProvider.cs3",
+    "name": "El Trece"
+  }
+]
